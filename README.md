@@ -4,6 +4,8 @@ ReverseUI is a static, browser-only Caddyfile workbench for building and editing
 
 It is designed for infrastructure users who want a safer visual editing layer while keeping the raw Caddyfile visible and editable. The raw config remains local to your browser: files are imported with the Browser File API, parsed in memory, edited locally, and exported back to disk.
 
+![ReverseUI main page](docs/main-page.jpg)
+
 ## What It Does
 
 - Import an existing Caddyfile into browser memory.
@@ -35,7 +37,11 @@ ReverseUI treats Caddyfiles as sensitive infrastructure configuration.
 - CodeMirror 6
 - Vitest
 
-## Requirements
+## Runtime Requirements
+
+The built app is static. It can be served by any static file server and does not require Node.js, a backend, or Caddy itself to run the UI.
+
+## Development Requirements
 
 - Node.js
 - npm
